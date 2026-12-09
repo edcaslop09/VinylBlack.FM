@@ -1,8 +1,12 @@
 class r_station():
 
-    def __init__(self, name, frequency, segment_list, cover, theme):
+    def __init__(self, name, frequency, segment_list, genre, cover=None, theme=None, id=None):
+
         self.name = name 
         self.frequency = frequency 
         self.segment_list = segment_list
+        self.genre = genre
         self.cover = cover 
-        self.theme = theme 
+        self.theme = theme
+        self.id = id
+1
