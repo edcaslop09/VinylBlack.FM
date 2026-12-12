@@ -33,6 +33,7 @@ class DB_Manager():
                         genre TEXT,
                         cover TEXT UNIQUE,
                         theme TEXT,
+                        is_default INTEGER DEFAULT 0
                         radio_station_id INTEGER PRIMARY KEY AUTOINCREMENT)"""
                         cursor.execute(radio_stations)
 
@@ -53,9 +54,9 @@ class DB_Manager():
                 with self.get_connection() as connection:
                         cursor = connection.cursor()
 
-                        query = """INSERT OR IGNORE INTO radio_station (name, frequency, segment_list, genre, cover, theme) VALUES (?,?,?,?,?,?)"""
+                        query = """INSERT OR IGNORE INTO radio_station (name, frequency, segment_list, genre, cover, theme, is_default) VALUES (?,?,?,?,?,?,?)"""
 
-                        values =  (station.name, station.frequency, station.segment_list, station.genre, station.cover, station.theme)
+                        values =  (station.name, station.frequency, station.segment_list, station.genre, station.cover, station.theme, int(station.is_default))
 
                         cursor.execute (query, values)
                         return cursor.lastrowid
