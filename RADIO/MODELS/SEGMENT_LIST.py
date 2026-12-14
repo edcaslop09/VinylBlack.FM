@@ -23,7 +23,7 @@ class segment_list():
             return self.playlist[self.current_index]
         return None 
 
-    def advance_to_nextTack(self):
+    def advance_to_nextTrack(self):
         if not self.playlist:
             return None 
         self.current_index += 1
@@ -35,4 +35,26 @@ class segment_list():
         return self.get_current_song()
     
 
+    def get_live_track( self, seconds_ofDay ):
+        total_lenght = 0
+        if not self.playlist: 
+            return (None, 0)
+
+        for song in self.playlist:
+            total_lenght += song.lenght 
+
+        if total_lenght <= 0:
+            return (self.playlist[0], 0)
+
+
+        r_station_flowPosition = seconds_ofDay % total_lenght
+
+        for i, song  in enumerate(self.playlist):
+            if r_station_flowPosition< song.lenght:
+                self.current_index = i
+                return (song,  r_station_flowPosition)
+
+            r_station_flowPosition -= song.lenght
+
+        
         
