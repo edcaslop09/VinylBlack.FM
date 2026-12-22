@@ -1,7 +1,7 @@
 from pathlib import Path
 import sqlite3
-from RADIO.MODELS.STATION import r_station
-from RADIO.MODELS.SONG import song
+from RADIO.MODELS.STATION import station_obj
+from RADIO.MODELS.SONG import song_obj
 
 
 Path("RADIO").mkdir(parents=True, exist_ok=True)
@@ -30,7 +30,7 @@ class DB_Manager():
                         radio_stations = """CREATE TABLE IF NOT EXISTS radio_station (name TEXT NOT NULL UNIQUE,
                         frequency TEXT UNIQUE,
                         genre TEXT,
-                        is_default INTEGER DEFAULT 0
+                        is_default INTEGER DEFAULT 0,
                         radio_station_id INTEGER PRIMARY KEY AUTOINCREMENT)"""
                         cursor.execute(radio_stations)
 
@@ -38,7 +38,7 @@ class DB_Manager():
 
                         songs = """CREATE TABLE IF NOT EXISTS song (song_id INTEGER PRIMARY KEY AUTOINCREMENT,
                         title TEXT NOT NULL,
-                        artist TEXT DEFAULT'Unknown',
+                        artist TEXT DEFAULT 'Unknown',
                         lenght INTEGER DEFAULT 0,
                         file_mp3 TEXT NOT NULL UNIQUE,
                         radio_station_id INTEGER, 
@@ -49,9 +49,9 @@ class DB_Manager():
                 with self.get_connection() as connection:
                         cursor = connection.cursor()
 
-                        query = """INSERT OR IGNORE INTO radio_station (name, frequency, segment_list, genre, is_default) VALUES (?,?,?,?,?)"""
+                        query = """INSERT OR IGNORE INTO radio_station (name, frequency, genre, is_default) VALUES (?,?,?,?)"""
 
-                        values =  (station.name, station.frequency, station.segment_list, station.genre, int(station.is_default))
+                        values =  (station.name, station.frequency, station.genre, int(station.is_default))
 
                         cursor.execute (query, values)
                         return cursor.lastrowid
@@ -65,7 +65,7 @@ class DB_Manager():
 
                         query = """INSERT OR IGNORE INTO song (title, artist, lenght, file_mp3, radio_station_id) VALUES (?,?,?,?,?)"""
 
-                        values = (song.name, song.artist, song.file_mp3, station.id)
+                        values = (song.title, song.artist, song.lenght, song.file_mp3, station.id)
 
                         cursor.execute(query, values)
                         
@@ -80,7 +80,7 @@ class DB_Manager():
                         rows = cursor.fetchall()
 
                         for row in rows: 
-                                station = r_station(*row)
+                                station = station_obj(*row)
                                 stations.append(station)
                         return stations
 
@@ -95,7 +95,7 @@ class DB_Manager():
                         row = cursor.fetchone()
 
                         if row is not None:
-                                return r_station(*row)
+                                return station_obj(*row)
                         return None
 
 
@@ -105,12 +105,12 @@ class DB_Manager():
                 with self.get_connection() as connection:
                         cursor = connection.cursor()
 
-                        query = """SELECT title, artist, lenght, file_mp3, song_id, radio_station_id, FROM song WHERE radio_station_id = ?"""
+                        query = """SELECT title, artist, lenght, file_mp3, song_id, radio_station_id FROM song WHERE radio_station_id = ?"""
                         cursor.execute(query,(station_id,))
                         rows = cursor.fetchall()
 
                         for row in rows:
-                                songs.append(song(*row))
+                                songs.append(song_obj(*row))
                 return songs 
 
 

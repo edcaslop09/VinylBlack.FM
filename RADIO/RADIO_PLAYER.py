@@ -37,8 +37,10 @@ class RadioPlayer():
         
         if Path(song.file_mp3).exists():
             pygame.mixer.music.load(song.file_mp3)
+            pygame.mixer.music.play(start=float(start_pos))
 
-            pygame.mixer.music.play(start= start_pos)
+            if not pygame.mixer.music.get_busy():
+                pygame.mixer.music.play()
             self.running = True
             return song
     
