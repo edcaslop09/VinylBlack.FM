@@ -1,0 +1,111 @@
+{
+    "station":{
+        "name" : "SADVARITO RADIO", 
+        "frequency" : "210 FM",
+        "genre" : "Latin Pop"
+    },
+
+    "songs": {
+        "[01] Álvaro Díaz - Pro.mp3": {
+            "title": "Pro",
+            "artist": "Álvaro Díaz"
+        },
+
+        
+        "[02] Álvaro Díaz, C. Tangana - Todas Mías.mp3": {
+            "title": "Todas Mías",
+            "artist": "Álvaro Díaz ft C. Tangana"
+        },
+
+        "[03] Álvaro Díaz - Asiento De Atrás.mp3": {
+            "title": "Asiento De Atrás",
+            "artist": "Álvaro Díaz"
+        },
+
+
+        "[04] Álvaro Díaz - Dame Un Break.mp3": {
+            "title": "Dame Un Break",
+            "artist": "Álvaro Díaz"
+        },
+
+
+        "[05] Álvaro Díaz, Cazzu, Caleb Calloway - Deportivo.mp3": {
+            "title": "Deportivo",
+            "artist": "Álvaro Díaz ft Cazzu, Caleb Calloway"
+        },
+
+
+        "[06] Álvaro Díaz, Sousa - Uwi.mp3": {
+            "title": "Uwi",
+            "artist": "Álvaro Díaz ft Sousa"
+        },
+
+
+        "[07] Álvaro Díaz, Milky Woodz, Lyanno - Dale Duro.mp3": {
+            "title": "Dale Duro",
+            "artist": "Álvaro Díaz ft Milky Woodz, Lyanno"
+        },
+
+
+        "[08] Álvaro Díaz, Kablito - El Último Baile (Mia 5).mp3": {
+            "title": "El Último Baile (Mia 5)",
+            "artist": "Álvaro Díaz ft Kablito"
+        },
+
+
+        "[09] Álvaro Díaz - Reina Pepiada.mp3": {
+            "title": "Reina Pepiada",
+            "artist": "Álvaro Díaz"
+        },
+
+
+        "[10] Álvaro Díaz - No Te Quiero Perder.mp3": {
+            "title": "No Te Quiero Perder",
+            "artist": "Álvaro Díaz"
+        },
+
+
+        "[11] Álvaro Díaz - Gongoli (2012).mp3": {
+            "title": "Gongoli (2012)",
+            "artist": "Álvaro Díaz"
+        },
+
+
+        "[12] Álvaro Díaz, Yensanjuan - ABC.mp3": {
+            "title": "ABC",
+            "artist": "Álvaro Díaz ft Yensanjuan"
+        },
+
+
+        "[13] Álvaro Díaz - Marla Singer.mp3": {
+            "title": "Marla Singer",
+            "artist": "Álvaro Díaz"
+        },
+
+
+        "[14] Álvaro Díaz, Sousa - De Nadie.mp3": {
+            "title": "De Nadie",
+            "artist": "Álvaro Díaz ft Sousa"
+        },
+
+
+        "[15] Álvaro Díaz, Yandel - Lo Que Te Duele.mp3": {
+            "title": "Lo Que Te Duele",
+            "artist": "Álvaro Díaz ft Yandel"
+        },
+
+
+        "[16] Álvaro Díaz, Fuego - Baja.mp3": {
+            "title": "Baja",
+            "artist": "Álvaro Díaz ft Fuego"
+        },
+
+
+        "[17] Álvaro Díaz - Torque.mp3": {
+            "title": "Torque",
+            "artist": "Álvaro Díaz"
+        }
+
+    }
+
+}
