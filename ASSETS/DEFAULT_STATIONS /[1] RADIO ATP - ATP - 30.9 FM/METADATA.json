@@ -1,0 +1,97 @@
+{
+    "station": {
+        "name" : "RADIO ATP", 
+        "frequency" : "30.9 FM",
+        "genre" : "Latin Pop"
+    },
+
+    "songs": {
+        "[01]  Nsqk - Radio ATP (skit).mp3": {
+            "title": "Radio ATP",
+            "artist": "NSQK"
+        },
+
+        "[02] Nsqk - Aún Te Pienso.mp3": {
+            "title": "Aun Te Pienso",
+            "artist": "NSQK"
+        },
+
+        "[03]  Nsqk - Cienciaficción.mp3": {
+            "title": "Cienciaficción",
+            "artist": "NSQK"
+        },
+
+        "[04] Nsqk - Tarde o temprano.mp3": {
+            "title": "Tarde o temprano",
+            "artist": "NSQK"
+        },
+
+        "[05] Nsqk - DJ Sísifo y sus favortias de la semana (skit).mp3": {
+            "title": "DJ Sísifo y sus favortias de la semana",
+            "artist": "NSQK"
+        },
+
+        "[06] Nsqk, El Malilla - MIATA ᕙ(⇀‸↼‶)ᕗ.mp3": {
+            "title": "MIATA ᕙ(⇀‸↼‶)ᕗ",
+            "artist": "NSQK ft El Malilla"
+        },
+
+        "[07] Nsqk, Easykid - BOBOMENSOTONTO.mp3": {
+            "title": "BOBOMENSOTONTO",
+            "artist": "NSQK ft Easykid"
+        },
+
+        "[08] Nsqk - rompecabezas (interludio).mp3": {
+            "title": "rompecabezas",
+            "artist": "NSQK"
+        },
+
+        "[09] Nsqk - misa.mp3": {
+            "title": "misa",
+            "artist": "NSQK"
+        },
+
+        "[10] Nsqk - Escuchar a nsqk cambió mi vida (skit).mp3": {
+            "title": "Escuchar a nsqk cambió mi vida",
+            "artist": "NSQK"
+        },
+
+        "[11] Nsqk, Alvaro Diaz - MUBI.mp3": {
+            "title": "MUBI",
+            "artist": "NSQK ft Alvaro Diaz"
+        },
+
+        "[12] Nsqk, paopao - Blamegame.mp3": {
+            "title": "Blamegame",
+            "artist": "NSQK ft paopao"
+        },
+
+        "[13] Nsqk - Mi top 3 del nuevo disco de nsqk (skit).mp3": {
+            "title": "Mi top 3 de ATP",
+            "artist": "NSQK"
+        },
+
+        "[14] Nsqk - si te portas bien.mp3": {
+            "title": "si te portas bien",
+            "artist": "NSQK"
+        },
+
+        "[15] Nsqk, Nina - los alpes.mp3": {
+            "title": "los alpes",
+            "artist": "NSQK ft Nina"
+        },
+
+        "[16] Nsqk - Nos vemos a la próxima (skit).mp3": {
+            "title": "Nos vemos a la próxima",
+            "artist": "NSQK"
+        },
+
+        "[17] Nsqk - RIP PETE.mp3": {
+            "title": "RIP PETE",
+            "artist": "NSQK"
+        }
+
+    }
+}
+
+

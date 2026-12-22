@@ -1,13 +1,14 @@
-class r_station():
+from RADIO.MODELS.SEGMENT_LIST import segment_list
 
-    def __init__(self, name, frequency, segment_list, genre, cover=None, theme=None, is_default = False, id=None):
+class station_obj():
+
+
+    def __init__(self, name, frequency, genre, is_default = False, id=None):
 
         self.name = name 
         self.frequency = frequency 
-        self.segment_list = segment_list
-        self.genre = genre
-        self.cover = cover 
-        self.theme = theme
+        self.genre = genre 
+
         self.is_default = bool(is_default)
         self.id = id
-1
+        self.segment_list = segment_list()

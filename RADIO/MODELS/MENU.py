@@ -1,4 +1,4 @@
-class menu():
+class menu_obj():
 
     def __init__(self, title, options=None,):
         self.options = list(options) if options is not None else []
